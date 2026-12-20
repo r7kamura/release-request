@@ -40,5 +40,10 @@ Then run the workflow from the Actions tab with the next version, and a pull req
 
 ## Inputs
 
-- `version`: Required. The next version to release (e.g. `1.2.3`).
-- `github-token`: Optional. GitHub access token. Defaults to `github.token`.
+- `version`
+  - The next version to release.
+  - Required
+  - Example: `1.2.3`
+- `github-token`
+  - GitHub access token.
+  - Default: `github.token`
